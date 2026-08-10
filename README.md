@@ -45,11 +45,7 @@ lambda_producer/          # Python Lambda that produces events to Kafka
 ## Prerequisites
 
 - AWS account with Bedrock model access (Claude Haiku 4.5)
-- Amazon MSK cluster (provisioned, plaintext/unauthenticated)
-- VPC with:
-  - Bedrock VPC Interface Endpoint (`com.amazonaws.<region>.bedrock-runtime`)
-  - DynamoDB VPC Gateway Endpoint
-  - Security group allowing port 443 inbound from itself
+- Amazon MSK cluster
 - Java 11+, Maven 3.8+
 - Node.js 18+, AWS CDK CLI
 - Python 3.12 (for Lambda)
@@ -132,14 +128,6 @@ Expected output:
 }
 ```
 
-## Key Learnings
-
-1. **Flink 2.3 required** — Flink Agents 0.3 needs Flink 2.3. Use `FLINK-2_3` runtime in Managed Flink.
-2. **VPC endpoints needed** — Bedrock PrivateLink endpoint required when Flink runs in a VPC.
-3. **Inference profiles** — Newer Bedrock models need `us.anthropic.claude-...` prefix.
-4. **Null output schema** — Pass `null` to `ReActAgent` to avoid JSON parse errors from model preamble text.
-5. **SDK v1 for DynamoDB** — Use `aws-java-sdk-dynamodb` (v1) to avoid classpath conflicts with the v2 SDK bundled in flink-agents.
-6. **Tools run locally** — Tool methods execute in your Flink TaskManager, not in Bedrock.
 
 
 
