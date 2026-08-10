@@ -29,7 +29,7 @@ SEED_DATA = [
         "tracking_number": "TRK-GP-99012",
         "current_status": "lost",
         "last_update": "2024-01-10T14:00:00Z",
-        "delay_reason": "Package not scanned since Jan 10. Investigation in progress.",
+        "delay_reason": "Package not scanned since Jan 10. Investigation in progress..",
     },
     {
         "order_id": "ORD-004",
