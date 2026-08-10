@@ -1,4 +1,4 @@
-"""Lambda handler that publishes Order_Events to Kafka (MSK)."""
+"""Lambda handler that publishes Order_Events to Kafka (MSK)"""
 
 import json
 import logging
