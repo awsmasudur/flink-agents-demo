@@ -141,12 +141,7 @@ Expected output:
 5. **SDK v1 for DynamoDB** — Use `aws-java-sdk-dynamodb` (v1) to avoid classpath conflicts with the v2 SDK bundled in flink-agents.
 6. **Tools run locally** — Tool methods execute in your Flink TaskManager, not in Bedrock.
 
-## Costs
 
-- **Managed Flink**: 1 KPU (~$0.11/hr) running continuously
-- **Bedrock**: ~3 API calls per event (Claude Haiku 4.5, ~$0.001/event)
-- **MSK**: depends on cluster type
-- **DynamoDB**: on-demand, negligible for PoC volume
 
 ## License
 
