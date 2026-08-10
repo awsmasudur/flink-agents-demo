@@ -1,7 +1,7 @@
 {
   "name": "order-issue-resolution-infra",
   "version": "1.0.0",
-  "description": "CDK infrastructure for Order Issue Resolution Agent PoC",
+  "description": "CDK infrastructure for Order Issue Resolution Agent",
   "scripts": {
     "build": "tsc",
     "cdk": "cdk"
